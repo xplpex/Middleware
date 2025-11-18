@@ -1,0 +1,41 @@
+{
+  "info": {
+    "name": "Middleware XML/REST",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": { "raw": "http://localhost:3000/health", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["health"] }
+      }
+    },
+    {
+      "name": "Cadastrar Cliente",
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Authorization", "value": "Bearer test-token-123" },
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nome\": \"João Silva\",\n  \"email\": \"joao.silva@example.com\",\n  \"cpf\": \"12345678901\"\n}"
+        },
+        "url": { "raw": "http://localhost:3000/api/clientes", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api","clientes"] }
+      }
+    },
+    {
+      "name": "Consultar Cliente",
+      "request": {
+        "method": "GET",
+        "header": [
+          { "key": "Authorization", "value": "Bearer test-token-123" }
+        ],
+        "url": { "raw": "http://localhost:3000/api/clientes/1", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api","clientes","1"] }
+      }
+    }
+  ]
+}

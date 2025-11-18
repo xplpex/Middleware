@@ -1,0 +1,16 @@
+{
+  "name": "middleware-xml",
+  "version": "1.0.0",
+  "description": "Middleware REST que converte JSON↔XML, criptografa dados sensíveis e integra com sistema legado simulado",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "fast-xml-parser": "^4.5.0",
+    "helmet": "^7.0.0",
+    "morgan": "^1.10.0"
+  }
+}
